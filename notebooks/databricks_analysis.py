@@ -11,12 +11,12 @@
 
 # COMMAND ----------
 
-# Install additional packages if needed
-# %pip install delta-spark duckdb
+# In Databricks, Delta Lake and PySpark are pre-installed.
+# matplotlib and pandas are also built-in. Nothing extra needed.
+# (duckdb is only used in the local Streamlit dashboard, not here)
 
 # COMMAND ----------
 
-import duckdb
 import matplotlib.pyplot as plt
 import pandas as pd
 from delta.tables import DeltaTable
